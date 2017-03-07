@@ -30,6 +30,6 @@ Shabus, The Cooperative Transportation Association of Jerusalem
 0. C
 
 ## Team Communication
-We discuss development at our [![Join the chat at https://gitter.im/jce-il/project-template](https://badges.gitter.im/jce-il/project-template.svg)]
+We discuss development at our [![Join the chat at https://gitter.im/jce-il/project-template](https://badges.gitter.im/jce-il/project-template.svg)](https://gitter.im/jce-il/SHABUS_INFO_APP)
 
 Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
