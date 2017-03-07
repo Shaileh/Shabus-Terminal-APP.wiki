@@ -1,1 +1,35 @@
 Welcome to the Shabus-INFO-APP wiki!
+
+# Team Page
+
+## Team Members
+<a href="https://github.com/ranSharon">
+<img src="https://avatars1.githubusercontent.com/u/26182908?v=3&s=400" alt="Ran Sharon" width="100" height="100">
+<a href="https://github.com/shaileh">
+<img src="https://avatars2.githubusercontent.com/u/26041301?v=3&s=460" alt="Shai Lehmann" width="100" height="100">
+<a href="https://github.com/Ibrahim-Abu-Rmaileh">
+<img src="https://avatars1.githubusercontent.com/u/26056359?v=3&s=400" alt="Ibrahim Abu Rmaileh" width="100" height="100">
+<a href="https://github.com/murradkh">
+<img src="https://avatars1.githubusercontent.com/u/26089554?v=3&s=400" alt="Murrad Khalil" width="100" height="100">
+<a href="https://github.com/yonatan-y">
+<img src="https://avatars2.githubusercontent.com/u/26081186?v=3&s=400" alt="Yonatan Yadid" width="100" height="100"><sup>1</sup>
+
+## Team Diversity
+We are 5 wise men that wish to build our first mobile app.
+
+## Client
+Shabus, The Cooperative Transportation Association of Jerusalem 
+
+### Other stakeholders in the project
+- Azrieli College of Engineering
+
+## Team Values
+
+0. A
+0. B
+0. C
+
+## Team Communication
+We discuss development at our [![Join the chat at https://gitter.im/jce-il/project-template](https://badges.gitter.im/jce-il/project-template.svg)](https://gitter.im/jce-il/SHABUS_INFO_APP)
+
+Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
