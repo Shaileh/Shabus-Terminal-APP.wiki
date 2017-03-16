@@ -5,9 +5,17 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 ### Initial Feature List
 
-0.
+1. Login system - login system for the bus drivers
+2. Client identifying system 
+3. Client identifying By Moovit user
+4. Coupon system
+5. Real Time system
+6. "Shekel per Kilometer" system
+7. NFC
 
 ### Initial Planning
+
+
 
 ### Risk Management
 
@@ -17,11 +25,12 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 | 2 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
 | 3 | New Team | Low | Diversity will help us overcome problems |
 
-## Development
+### Development
+
+
 
 ### Tools
 
-### Deployment
 
 ### Version Control
 
