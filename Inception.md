@@ -21,9 +21,11 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
-| 1 | Competitors | High | Work first on new feature |
+| 1 | Unfamiliar development tools| High | 1. Consulting Dr. Yagel and Yaacov<br/> 2. Learning form the internet |
 | 2 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
-| 3 | New Team | Low | Diversity will help us overcome problems |
+| 3 | High expectations from client | Medium |Frequent communication with the client to match his exceptions to the team abilities |
+| 4 | Limited access to hardware | Low | 1. Try to learn and implement ionic technology<br/>2. Built the app without hardware use   |
+| 5 | New Team | Low | Diversity will help us overcome problems |
 
 ### Development
 
