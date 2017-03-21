@@ -43,6 +43,7 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 
 https://drive.google.com/file/d/0BxIjLFCQKzrsNHlLd2k1T180STA/view?usp=sharing
+file:///C:/Users/DELL/Desktop/Shabus%20system%20use%20case%20-%20Page%201.jpeg
 ### Testing Strategy
 
 e.g., we will write a manual acceptance test script for every major use case and automated unit tests for core functionality.
