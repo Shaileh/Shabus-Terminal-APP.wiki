@@ -32,7 +32,9 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 
 ### Tools
-
+Angular CLI<br/>
+BootStrap<br/>
+Rest API
 
 ### Version Control
 
