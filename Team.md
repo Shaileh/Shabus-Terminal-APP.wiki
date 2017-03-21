@@ -1,4 +1,4 @@
-Welcome to the Shabus-INFO-APP wiki!
+Welcome to the Shabus-Terminal-APP!
 
 # Team Page
 
