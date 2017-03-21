@@ -40,7 +40,7 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 ### Initial Architecture
 
-![Shabus system use case](Shabus system use case - Page 1.jpeg)
+![Shabus system use case](https://drive.google.com/drive/folders/0BxIjLFCQKzrsNVRiRWJDSXEzMDQ)
 
 ### Testing Strategy
 
