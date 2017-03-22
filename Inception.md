@@ -41,10 +41,7 @@ Rest API
 ### Coding Convention
 
 ### Initial Architecture
-
-
-
-https://drive.google.com/file/d/0BxIjLFCQKzrsNHlLd2k1T180STA/view?usp=sharing
+![UseCase](https://github.com/Shaileh/Shabus-Terminal-APP/blob/master/Materials/UseCase.jpeg?raw=true)
 ### Testing Strategy
 
 e.g., we will write a manual acceptance test script for every major use case and automated unit tests for core functionality.
