@@ -50,8 +50,8 @@ BootStrap<br/>
 Rest API
 
 ### Version Control
- The code
-
+ The code will be synchronized all the time on our github ([repository](https://github.com/Shaileh/Shabus-Terminal-APP)) so that the group members can be updated all the time . 
+ 
 ### Coding Convention
 
 ### Initial Architecture
