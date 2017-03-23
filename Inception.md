@@ -53,7 +53,7 @@ Rest API
  The code will be synchronized all the time on our github ([repository](https://github.com/Shaileh/Shabus-Terminal-APP)) so that the group members can be updated all the time . 
  
 ### Coding Convention
-
+We'll be more or less strict to the coding standars of Angular which detailed [here](https://angular.io/styleguide).
 ### Initial Architecture
 ![UseCase](https://github.com/Shaileh/Shabus-Terminal-APP/blob/master/Materials/UseCase.jpeg?raw=true)
 ### Testing Strategy
