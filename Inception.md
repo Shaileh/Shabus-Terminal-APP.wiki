@@ -15,15 +15,15 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 ### Initial Planning
 
-Iteration 0 : Scheduling a meeting with the group members so they get to know each other closely, so far we create our own application repository on github. In Addition to the Wiki page used to document the whole development process. Then  Contact the organisation representative to schedule a first meeting in order to discuss the features, setting the priorities of the requirements . by far we can build initial requirement specification document.(two weeks more or less).
+Iteration 0 : Scheduling a meeting with the group members so they get to know each other closely, so far we create our own application repository on github. In Addition to the Wiki page used to document the whole development process. Then  Contact the organisation representative to schedule a first meeting in order to discuss the features, setting the priorities of the requirements . by far we can build initial requirement specification document.(one week).
  
-Iteration 1 :  Starting the developing stage by building a login page (which will be considered as the home page of the application). Deciding a styling and layout method.
+Iteration 1 :  Starting the developing stage by building a login page (which will be considered as the home page of the application). Deciding a styling and layout method.(two weeks more or less).
 
-Iteration 2 : Considering the information we've collected on the application so far, yet we can build passenger identification system , initialize the database of SHABUS and connect it to our application.Then build a screen that handles a MOOVIT passenger situation.()
+Iteration 2 : Considering the information we've collected on the application so far, yet we can build passenger identification system , initialize the database of SHABUS and connect it to our application.Then build a screen that handles a MOOVIT passenger situation.(3 weeks).
 
-Iteration 3 : Building a Coupon system ,and real Time system which uses GPS.And testing the functionality of the features that we have implemented so far. ()
+Iteration 3 : Building a Coupon system ,and real Time system which uses GPS.And testing the functionality of the features that we have implemented so far. (3 weeks).
 
-Iteration 4 : deploying a testing strategy (detailed at the bottom of the page) in order to test that hardware, since our application includes some features that involves hardware components. if works well, we can start implementing the hardware features of the application such as "Shekel per Kilometre" system.
+Iteration 4 : deploying a testing strategy (detailed at the bottom of the page) in order to test that hardware, since our application includes some features that involves hardware components. if works well, we can start implementing the hardware features of the application such as "Shekel per Kilometre" system.(two weeks)
 
 
 
