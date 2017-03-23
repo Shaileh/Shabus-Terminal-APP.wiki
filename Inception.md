@@ -45,9 +45,12 @@ Iteration 4 : deploying a testing strategy (detailed at the bottom of the page) 
 
 
 ### Tools
-Angular CLI<br/>
-BootStrap<br/>
-Rest API
+Angular CLI - for implementing the functionality and the style of the application.<br/>
+Visual studio code - used as developing environment.<br/>
+BootStrap - used for packaging the web application and launching it as a "Moblie" application. <br/>
+Rest API<br/>
+Ionic <br/>
+Firebase - used for deploying our application to the internet during the whole developing stage.
 
 ### Version Control
  The code will be synchronized all the time on our github ([repository](https://github.com/Shaileh/Shabus-Terminal-APP)) so that the group members can be updated all the time . 
