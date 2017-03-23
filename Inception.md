@@ -44,7 +44,7 @@ Rest API
 ![UseCase](https://github.com/Shaileh/Shabus-Terminal-APP/blob/master/Materials/UseCase.jpeg?raw=true)
 ### Testing Strategy
 
-While devloping the app we will bulid our own DB (Mock object) that will resemble the drivers and passengers DB and test our login (main part of the app) features.
+While devloping the app we will bulid our own DB ([Mock object](https://en.wikipedia.org/wiki/Mock_object)) that will resemble the drivers and passengers DB and test our login (main part of the app) features.
 
 
 
