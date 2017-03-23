@@ -44,6 +44,7 @@ Rest API
 ![UseCase](https://github.com/Shaileh/Shabus-Terminal-APP/blob/master/Materials/UseCase.jpeg?raw=true)
 ### Testing Strategy
 
-e.g., we will write a manual acceptance test script for every major use case and automated unit tests for core functionality.
+While devloping the app we will bulid our own DB (Mock object) that will resemble the drivers and passengers DB and test our login (main part of the app) features.
+
 
 
