@@ -15,15 +15,16 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 ### Initial Planning
 
-Iteration 1 : Scheduling a meeting with the group members so they get to know each other closely, so far we create our own application repository on github. In Addition to the Wiki page used to document the whole development process.(not more than one week)
+Iteration 0 : Scheduling a meeting with the group members so they get to know each other closely, so far we create our own application repository on github. In Addition to the Wiki page used to document the whole development process. Then  Contact the organisation representative to schedule a first meeting in order to discuss the features, setting the priorities of the requirements . by far we can build initial requirement specification document.(two weeks more or less).
+ 
+Iteration 1 :  Starting the developing stage by building a login page (which will be considered as the home page of the application). Deciding a styling and layout method.
 
-Iteration 2 :  Contact the organisation representative to schedule a first meeting in order to discuss the features, setting the priorities of the requirements . by far we can build initial requirement specification document.(one week more or less).
+Iteration 2 : Considering the information we've collected on the application so far, yet we can build passenger identification system , initialize the database of SHABUS and connect it to our application.Then build a screen that handles a MOOVIT passenger situation.()
 
-Iteration 3 : Considering the information we've collected on the application so far, yet we can build a prototype which can be a login page or just adding the component to the page with no functional behaviour. as recommended we will use the ([MockFlow](https://www.mockflow.com/)) for that purpose. (1-2 weeks).
+Iteration 3 : Building a Coupon system ,and real Time system which uses GPS.And testing the functionality of the features that we have implemented so far. ()
 
-Iteration 4 : present the prototype to the organisation and consider their feedback for changing/improving features.if the prototype match their expectations (we hope so!) we will start officially developing the application in the most appropriate practice that we decide at this level of the project.(4-5 weeks)   
+Iteration 4 : deploying a testing strategy (detailed at the bottom of the page) in order to test that hardware, since our application includes some features that involves hardware components. if works well, we can start implementing the hardware features of the application such as "Shekel per Kilometre" system.
 
-Iteration 5 : deploying a testing strategy (detailed at the bottom of the page) in order to make sure that we are going according to the plan and the application is 100% fulfilling the requirements.(2-3 weeks).
 
 
 ### Risk Management
