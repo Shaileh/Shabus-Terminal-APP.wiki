@@ -44,8 +44,8 @@ Rest API
 ![UseCase](https://github.com/Shaileh/Shabus-Terminal-APP/blob/master/Materials/UseCase.jpeg?raw=true)
 ### Testing Strategy
 
-While devloping the app we will bulid our own DB ([Mock object](https://en.wikipedia.org/wiki/Mock_object)) that will resemble the drivers and passengers DB and test our login (main part of the app) features.
-After we will finsih 50% of the app features we will test the app with the organization drivers and join one of them to a test ride, after that we will hear his feedbacks.
+While devloping the app we will bulid our own DB ([Mock object](https://en.wikipedia.org/wiki/Mock_object)) that will resemble the drivers and passengers DB and test our login (main part of the app) features.<br/>
+After we will finsih 50% of the app features we will test the app with the organization drivers and join one of them to a test ride, after that we will hear his feedbacks.<br/>
 While devloping we also have a meetings with the organization CEO and head engineer for hearind thers feedbacks.   
 
 
