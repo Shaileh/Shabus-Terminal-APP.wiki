@@ -11,8 +11,17 @@ Welcome to the Shabus-Terminal-APP!
 <img src="https://avatars1.githubusercontent.com/u/26056359?v=3&s=400" alt="Ibrahim Abu Rmaileh" width="100" height="100">
 <a href="https://github.com/murradkh">
 <img src="https://avatars1.githubusercontent.com/u/26089554?v=3&s=400" alt="Murrad Khalil" width="100" height="100">
+</a>
 <a href="https://github.com/yonatan-y">
 <img src="https://avatars2.githubusercontent.com/u/26081186?v=3&s=400" alt="Yonatan Yadid" width="100" height="100">
+</a>
+
+* Ran Sharon
+* Shai Lehmann
+* Ibrahim Abu Rmaileh
+* Murrad Khalil
+* Yonatan Yadid
+
 
 ## Team Diversity
 We are 5 wise men that wish to build our first mobile app.
