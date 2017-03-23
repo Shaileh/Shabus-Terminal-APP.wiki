@@ -59,7 +59,7 @@ Rest API
 ### Testing Strategy
 
 While devloping the app we will bulid our own DB ([Mock object](https://en.wikipedia.org/wiki/Mock_object)) that will resemble the drivers and passengers DB and test our login (main part of the app) features.<br/>
-After we will finsih 50% of the app features we will test the app with the organization drivers and join one of them to a test ride, after that we will hear his feedbacks.<br/>
-While devloping we also have a meetings with the organization CEO and head engineer for hearing theres feedbacks also.   
+After finishing 50% of the app features we will test it with the organization drivers and join one of them to a test ride, as consedering the driver's feedback.<br/>
+Also, while developing stage, we'll schedule a meeting withe the CEO of SHABUS and his head engineer for hearing theirs feedbacks also.
 
 
