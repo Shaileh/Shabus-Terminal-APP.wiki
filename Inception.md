@@ -37,7 +37,7 @@ Iteration 5 : deploying a testing strategy (detailed at the bottom of the page) 
 | 5 | Unknown Hardware| Medium |1. Hybrid app<br/>2. Frequent communication with the client  |
 | 6 | Limited access to hardware | Low | 1. Try to learn and implement ionic technology<br/>2. Built the app without hardware use   |
 | 7 | New Team | Low | Diversity will help us overcome problems 
-| 8 | Code Loss | Low | Back up all the code in external drive such as google drive,dropbox etc..
+| 8 | Code Loss | Low | Back up all the code in external cloud such as google drive,dropbox etc..
 | 9 | Unexpected requirement change | High | developing the application in a modulure way , so it can be flixeble for changing | 
 ### Development
 
