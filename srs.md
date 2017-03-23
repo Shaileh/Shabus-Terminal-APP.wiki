@@ -9,6 +9,9 @@
 
 ## Introduction
 ### Goal
+The Developed product is a moblie application, the application will be developed for Shabus a cooperative transportation association in jerusalem.
+The application will be used by drivers and passngers while the Shabus drive line will be active, but mainly by the drivers.
+The main purpse of the app is to assist Shabus drivers with theres tasks while driving in the most esey and efficient way.
 ### Scope
 ### Glossary
 ### Overview
