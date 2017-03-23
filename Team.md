@@ -32,6 +32,9 @@ Shabus, The Cooperative Transportation Association of Jerusalem
 
 ### Other stakeholders in the project
 - Azrieli College of Engineering
+- MOOVIT Application
+- Other transportation companies
+- Jerusalem residence
 
 ## Team Values
 
