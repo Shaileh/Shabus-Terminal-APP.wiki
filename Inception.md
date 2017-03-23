@@ -48,6 +48,7 @@ Iteration 4 : deploying a testing strategy (detailed at the bottom of the page) 
 Angular CLI - for implementing the functionality and the style of the application.<br/>
 Visual studio code - used as developing environment.<br/>
 BootStrap - used for packaging the web application and launching it as a "Moblie" application. <br/>
+Firebase - used for deploying our application to the internet during the whole developing stage.
 Rest API<br/>
 Ionic <br/>
 Firebase - used for deploying our application to the internet during the whole developing stage.
