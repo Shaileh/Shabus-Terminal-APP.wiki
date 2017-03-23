@@ -23,6 +23,13 @@
 ### UC2
 
 ## User Stories
+1.Login system - login system for the bus drivers</br>
+2.Client identifying system</br>
+3.Client identifying By Moovit user</br>
+4.Coupon system</br>
+5.Real Time system</br>
+6."Shekel per Kilometer" system</br>
+7.NFC</br>
 
 ## Other / Non-functioanl Requirements
 ### Environmental Requirements
