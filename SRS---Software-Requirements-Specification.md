@@ -5,7 +5,7 @@
 ###  [[SRS-Review-Summary]]
 
 ## Optional: SRS External Document: 
-[link](./se-proj03-srs-template.docx)
+[link](https://github.com/Shaileh/Shabus-Terminal-APP/blob/master/Materials/SRS.pdf)
 
 ## Introduction
 ### Goal
