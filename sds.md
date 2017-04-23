@@ -31,7 +31,7 @@ Risk High-Medium-Low.
 
 ## 5.Risk management:
 | #| Risk| Type| Severity|Probability |Prevention procedure|Treatment procedure|
-|---|------|-------|---|---|----------------|--------------|
+|---|------|-------|---|---|-----------|----------|
 |1|Unexpected requirement change|Development and product |3|1|developing the application in a modular way , so it can be flexible for changing|Making the application more modularity as much we can|
 |2|Complicated requirements|Development|2|1|We will meet the client to match expectations between us|Keeping connection between us and the client, so any thing we see is complicated we discuss it with the client |
 |3|The client is not satisfied about the app|Product|3|2|To work more effective on the project or we make a several appointment with client to show him the progress|We will try to make the requested changes in time|
@@ -39,3 +39,6 @@ Risk High-Medium-Low.
 |5|High expectations from client|Development and product|1|3|Frequent communication with the client to match his exceptions to the team abilities| Informing him not to expect too much from us|
 |6|New Team|Development|2|3|Diversity will help us overcome problems|Keeping in connection with each other ,to increase to confidence and the knowledge between each other
 |7|Not completing the application |Product Risk|3|3|To be more effectively ,more effort and time on the application |Consulting Dr. Yagel and Yaacov|
+|8|Code Loss|Business risk and Development |1|3|Back up all the code in external cloud such as google drive,dropbox etc..|____|
+|8|Lack of knowledge of developments software|Product and Development Risk|2|2|Reading online materials and consultations with experienced people|Take advice from other students who have enough knowledge.|
+|9|The client aborting the project or getting new team.|Business Development risk|3|2|To keep him informed about our progress .|_______|
