@@ -25,6 +25,7 @@ Risk High-Medium-Low.
 | 3 | Modifying MOOVIT users list | If it is your first time getting on a Shabus bus,Shabus offers you a one-time free travel.So the system should modify a MOOVIT user so he won't be able to have more free rides. | 7 | Medium |
 | 4 | Coupon system | Shabus offers certain passengers some sort of privileges such as having coupon which allows the passenger to pay less and etc...| 5 | Low | 
 | 5 | "shekel per kilo-meter" | For some paths, Shabus offers the passengers a price which they pay one shekel per kilo-meter . so the system should "calculate" the kilo-meters "depending on the stations" so the price would be calculated per each passengers. | 4 | Medium |
+| 6 | Real Time Location | The application should report the bus location every 30 second. | 3 | Low | 
 
  
 
