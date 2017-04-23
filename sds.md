@@ -33,3 +33,4 @@ Risk High-Medium-Low.
 | #| Risk| Type| Severity|Probability |Prevention procedure|Treatment procedure|
 |---|------|-------|---|---|----------------|--------------|
 |1|Unexpected requirement change|Development and product |3|1|developing the application in a modular way , so it can be flexible for changing|Making the application more modularity as much we can|
+|2|Complicated requirements|Development|2|1|We will meet the client to match expectations between us|Keeping connection between us and the client, so any thing we see is complicated we discuss it with the client |
