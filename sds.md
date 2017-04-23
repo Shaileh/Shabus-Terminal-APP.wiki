@@ -40,5 +40,5 @@ Risk High-Medium-Low.
 |6|New Team|Development|2|3|Diversity will help us overcome problems|Keeping in connection with each other ,to increase to confidence and the knowledge between each other
 |7|Not completing the application |Product Risk|3|3|To be more effectively ,more effort and time on the application |Consulting Dr. Yagel and Yaacov|
 |8|Code Loss|Business risk and Development |1|3|Back up all the code in external cloud such as google drive,dropbox etc..|____|
-|8|Lack of knowledge of developments software|Product and Development Risk|2|2|Reading online materials and consultations with experienced people|Take advice from other students who have enough knowledge.|
-|9|The client aborting the project or getting new team.|Business Development risk|3|2|To keep him informed about our progress .|_______|
+|9|Lack of knowledge of developments software|Product and Development Risk|2|2|Reading online materials and consultations with experienced people|Take advice from other students who have enough knowledge.|
+|10|The client aborting the project or getting new team.|Business Development risk|3|2|To keep him informed about our progress .|_______|
