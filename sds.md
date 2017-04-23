@@ -28,3 +28,5 @@ Risk High-Medium-Low.
 | 5 | "shekel per kilo-meter" | For some paths, Shabus offers the passengers a price which they pay one shekel per kilo-meter . so the system should "calculate" the kilo-meters "depending on the stations" so the price would be calculated per each passengers. | 4 | Medium |
 | 6 | Real Time Location | The application should report the bus location every 30 second. | 3 | Low | 
 | 7 | NFC (optional) | Shabus thinks that in future they would issue passenger card . exactly like RAV-KAV | 0 | Very Low |
+Risk management:
+
