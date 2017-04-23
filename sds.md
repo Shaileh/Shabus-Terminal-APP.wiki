@@ -30,8 +30,8 @@ Risk High-Medium-Low.
 | 7 | NFC (optional) | Shabus thinks that in future they would issue passenger card . exactly like RAV-KAV | 0 | Very Low |
 
 ## 5.Risk management:
-| #| Risk| Type| Severity|Probability |Prevention procedure|Treatment procedure|
-|---|------|-------|---|---|-----------|----------|
+| #| Risk|Type| Severity|Probability |Prevention procedure|Treatment procedure|
+|---|------|----|---|---|-----------|----------|
 |1|Unexpected requirement change|Development and product |3|1|developing the application in a modular way , so it can be flexible for changing|Making the application more modularity as much we can|
 |2|Complicated requirements|Development|2|1|We will meet the client to match expectations between us|Keeping connection between us and the client, so any thing we see is complicated we discuss it with the client |
 |3|The client is not satisfied about the app|Product|3|2|To work more effective on the project or we make a several appointment with client to show him the progress|We will try to make the requested changes in time|
