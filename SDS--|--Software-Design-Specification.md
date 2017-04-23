@@ -7,7 +7,7 @@ The main purpose of the design document is to simplize the software architecture
 
 ## The objectives we are expecting to full-fill considering this document:
 1. Preparing us to move from the "documenting" part to the real developing part(coding).
--Turning point of the project-
+--Turning point of the project-
 2. Used as a reference for spliting the work between team members.
 3. To discuss the whole structure of different layers by describing the relations between each component in our application. 
 4. Fixed dissensions about every features that involves design and architecture.
