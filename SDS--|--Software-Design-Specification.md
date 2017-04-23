@@ -14,7 +14,7 @@ The main purpose of the design document is to simplize the software architecture
 5. Used as reference for final dissensions of every things that involves multiple option, such as which coding language will be used,which environment used during developing, which software used to share the code , etc...)
 6. Explaining the process of connecting the software with the hardware.
 
-asdasdasdasd-asdasdasd
+asdasdasdasd-asdasdasd-
 
 
 
