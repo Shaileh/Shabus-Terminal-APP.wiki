@@ -29,5 +29,6 @@ Risk High-Medium-Low.
 | 6 | Real Time Location | The application should report the bus location every 30 second. | 3 | Low | 
 | 7 | NFC (optional) | Shabus thinks that in future they would issue passenger card . exactly like RAV-KAV | 0 | Very Low |
 
-# 5.Risk management:
-
+## 5.Risk management:
+|   | Risk| Type| Severity|Probability |Prevention procedure|Treatment procedure|
+|---|------|-------|---|---|----------------|--------------|
