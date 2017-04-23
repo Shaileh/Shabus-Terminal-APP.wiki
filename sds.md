@@ -30,6 +30,9 @@ Risk High-Medium-Low.
 | 7 | NFC (optional) | Shabus thinks that in future they would issue passenger card . exactly like RAV-KAV | 0 | Very Low |
 
 # 2.UML:
+## 2.1.Deployment Diagrams:
+![](https://raw.githubusercontent.com/Shaileh/Shabus-Terminal-APP/master/Materials/SDS/SDS%20-%20Deployment%20Diagrams.png)
+
 
 ## 2.3.Sequence Diagrams:
 ![](http://i64.tinypic.com/b7fn89.png)
