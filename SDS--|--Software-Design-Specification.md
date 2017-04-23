@@ -1,4 +1,4 @@
-# 1. Main Product Features & Capabilities:
+# 1.Introduction Document Goals & Capabilities:
 ## 1.1 The purpose of this document:
 This document gives a detailed description of the different stages during the developing process.
 It provides several diagrams which discuss a different features of our application, in addition , this document will provide a detailed explanation including technical reviews of what requirements our client asked for whether its functional or non-functional , beside the risks during the developing (Written in the previous document SRS).
@@ -13,6 +13,8 @@ The main purpose of the design document is to simplize the software architecture
 5. Used as a reference for testing and bugs handling -thanks to this document, we know more or less how the application suppose to be looking and functioning ,so we can do testing according to the things that appear in this document-.
 5. Used as reference for final dissensions of every things that involves multiple option, such as which coding language will be used,which environment used during developing, which software used to share the code , etc...)
 6. Explaining the process of connecting the software with the hardware.
+## 1.3 Capabilities
+
 
 
 
