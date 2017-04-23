@@ -5,7 +5,7 @@ It provides several diagrams which discuss a different features of our applicati
 
 The main purpose of the design document is to simplize the software architecture and spliting it into technical methods in order to start the developing iterations. this process is done by connecting between the different layers - database, logic, users, GUI interface.
 
-## The objectives we are expecting to full-fill considering this document:
+## 1.2 The objectives we are expecting to full-fill considering this document:
 1. Preparing us to move from the "documenting" part to the real developing part(coding and styling the screens). -Turning point of the project-
 2. Used as a reference for spliting the work between team members.
 3. To discuss the whole structure of different layers by describing the relations between each component in our application. 
