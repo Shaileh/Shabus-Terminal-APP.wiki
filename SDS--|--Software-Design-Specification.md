@@ -23,7 +23,9 @@ Risk High-Medium-Low.
 | 1 | login | Bus driver should login to the system every time they start a shift | 9 | High |
 | 2 | Passenger Identifying | Every passenger should be identified by their phone number when getting on the bus | 9 | High |
 | 3 | Modifying MOOVIT users list | If it is your first time getting on a Shabus bus,Shabus offers you a one-time free travel.So the system should modify a MOOVIT user so he won't be able to have more free rides. | 7 | Medium |
+| 4 | Coupon system | Shabus offers certain passengers some sort of privileges such as having coupon which allows the passenger to pay less and etc...| 5 | Low | 
 
+ 
 
 
 
