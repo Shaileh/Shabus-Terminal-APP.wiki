@@ -15,6 +15,7 @@ The main purpose of the design document is to simplize the software architecture
 6. Explaining the process of connecting the software with the hardware.
 ## 1.3 Capabilities
 Priority from 1 (very low) to 9 (very high).
+
 Risk High-Medium-Low
 
 |   | Capability| Description| Priority |Risk if not done |
