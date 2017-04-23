@@ -16,11 +16,13 @@ The main purpose of the design document is to simplize the software architecture
 ## 1.3 Capabilities
 Priority from 1 (very low) to 9 (very high).
 
-Risk High-Medium-Low
+Risk High-Medium-Low.
 
 |   | Capability| Description| Priority |Risk if not done |
 |---|------|----------|----------|--------|
 | 1 | login | Bus driver should login to the system every time they start a shift | 9 | High |
+| 2 | Passenger Identifying | Every passenger should be identified by their phone number when getting on the bus | 9 | High |
+
 
 
 
