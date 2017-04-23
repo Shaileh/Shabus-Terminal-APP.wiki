@@ -29,6 +29,16 @@ Risk High-Medium-Low.
 | 6 | Real Time Location | The application should report the bus location every 30 second. | 3 | Low | 
 | 7 | NFC (optional) | Shabus thinks that in future they would issue passenger card . exactly like RAV-KAV | 0 | Very Low |
 
+## 3.Persistence:
+All data wiil be saved in a external sever that the organization provides us.<br/> 
+The data will be extracted form the server by HTTP requests using REST API.
+
+## 4.Non-functional Requirements:
+
+* Friendly and convenient interface, simple to use.
+* The user must by registered to the system before usage.
+* The sever must be maintained by the organization. 
+
 ## 5.Risk management:
 |#| Risk|Type|Severity|Probability|Prevention procedure|Treatment procedure|
 |---|------|--|--|---|---------------|----------------|
