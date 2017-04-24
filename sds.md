@@ -38,7 +38,7 @@ Risk High-Medium-Low.
 ![](http://i64.tinypic.com/b7fn89.png)
 
 # 3.Persistence:
-All data wiil be saved in a external sever that the organization provides us.<br/> 
+All data will be saved in a external sever that the organization provides us.<br/> 
 The data will be extracted form the server by HTTP requests using REST API.
 
 # 4.Non-functional Requirements:
