@@ -60,3 +60,7 @@ The data will be extracted form the server by HTTP requests using REST API.
 |8|Code Loss|Business risk and Development |1|3|Back up all the code in external cloud such as google drive,dropbox etc..|____|
 |9|Lack of knowledge of developments software|Product and Development Risk|2|2|Reading online materials and consultations with experienced people|Take advice from other students who have enough knowledge.|
 |10|The client aborting the project or getting new team.|Business Development risk|3|2|To keep him informed about our progress .|_______|
+
+# 6. User Manual
+
+# 7. Initial Test Plan
