@@ -26,7 +26,9 @@ The Navigation in the app will made by the nav manu.
 <img src="https://github.com/Shaileh/Shabus-Terminal-APP/blob/master/Materials/SDS/NavBar.png?raw=true" width="300">
 
 
+##Technical Support and Bugs
 
+For any problem and technical support you can contact us with the contact details at the following page: [Team Page](https://github.com/Shaileh/Shabus-Terminal-APP/wiki/Team)
 
   
 
