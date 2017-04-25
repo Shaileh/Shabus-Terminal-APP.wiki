@@ -62,5 +62,5 @@ The data will be extracted form the server by HTTP requests using REST API.
 |10|The client aborting the project or getting new team.|Business Development risk|3|2|To keep him informed about our progress .|_______|
 
 # 6. User Manual
-
+[User Manual](https://github.com/Shaileh/Shabus-Terminal-APP/wiki/user-manual)
 # 7. Initial Test Plan
