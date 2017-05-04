@@ -1,4 +1,6 @@
 
+
+
 # 1.Introduction Document Goals & Capabilities:
 ## 1.1 The purpose of this document:
 This document gives a detailed description of the different stages during the developing process.
