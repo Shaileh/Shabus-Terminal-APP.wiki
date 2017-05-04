@@ -54,6 +54,6 @@ The second iteration will dedicate to add more functionality to the application
 
 Tasks:
 1. Adding Routing to the application
-2. 
-### Iteration 3 -
-### Iteration 4 -   
+2. Build servies to comunicate with shabus server (the servies will not used by the component in this stage)
+3. Build the moovit component
+4. Build coupon component   
