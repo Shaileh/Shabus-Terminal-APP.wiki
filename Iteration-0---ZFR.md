@@ -56,4 +56,7 @@ Tasks:
 1. Adding Routing to the application
 2. Build servies to comunicate with shabus server (the servies will not used by the component in this stage)
 3. Build the moovit component
-4. Build coupon component   
+4. Build coupon component
+
+##Documentation
+[User manual](https://github.com/Shaileh/Shabus-Terminal-APP/wiki/user-manual)
