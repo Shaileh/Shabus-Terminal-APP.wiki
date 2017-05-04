@@ -2,4 +2,4 @@
 * Added Risks to Main Product Features & Capabilities
 * Added new sequence diagram that describes main use case
 * Updated first two non-functional requirements
-* Added collection diagram for our MongoDB
+* Added collection diagram for our MongoDB or firebase
