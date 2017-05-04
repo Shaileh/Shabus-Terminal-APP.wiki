@@ -41,7 +41,7 @@ Risk High-Medium-Low.
 
 ## 2.3.CRC Cards:
 ![](https://github.com/Shaileh/Shabus-Terminal-APP/blob/master/Materials/SDS/CRC%20Maker-1.png)
-
+![](https://github.com/Shaileh/Shabus-Terminal-APP/blob/master/Materials/SDS/CRC%20Maker-2.png)
 ## 2.4.Sequence Diagrams:
 ![](http://i64.tinypic.com/b7fn89.png)
 
