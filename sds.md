@@ -79,3 +79,8 @@ The data will be extracted form the server by HTTP requests using REST API.
 4.login as a driver.<br/> 
 5.login as a passenger.<br/> 
 6.Modify passenger as a MOOVIT user.<br/> 
+
+# Related Documentation
+User Manual
+SDS Review Summary
+
