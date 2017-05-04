@@ -36,6 +36,9 @@ Risk High-Medium-Low.
 ![](https://raw.githubusercontent.com/Shaileh/Shabus-Terminal-APP/master/Materials/SDS/SDS%20-%20Deployment%20Diagrams.png)
 
 
+## 2.2.Class Diagram:
+![](https://github.com/Shaileh/Shabus-Terminal-APP/blob/master/Materials/SDS/shabust.jpg)
+
 ## 2.3.Sequence Diagrams:
 ![](http://i64.tinypic.com/b7fn89.png)
 
