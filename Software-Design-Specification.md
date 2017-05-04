@@ -39,7 +39,10 @@ Risk High-Medium-Low.
 ## 2.2.Class Diagram:
 ![](https://github.com/Shaileh/Shabus-Terminal-APP/blob/master/Materials/SDS/shabust.jpg)
 
-## 2.3.Sequence Diagrams:
+## 2.3.CRC Cards:
+![](https://github.com/Shaileh/Shabus-Terminal-APP/blob/master/Materials/SDS/CRC%20Maker-1.png)
+
+## 2.4.Sequence Diagrams:
 ![](http://i64.tinypic.com/b7fn89.png)
 
 # 3.Persistence:
