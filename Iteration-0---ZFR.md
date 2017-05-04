@@ -38,6 +38,7 @@ US8- The Client received a coupon with a code and type it to the application to 
 
 
 ## Task Management
+To navigate to our missions board press [here](https://github.com/Shaileh/Shabus-Terminal-APP/projects/1)
 ### Iteration 1 -
 
 In the first iteration we will build the first two identification pages (from US1 and US2) and navigation menu.
