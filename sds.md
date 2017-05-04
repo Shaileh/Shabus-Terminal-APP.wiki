@@ -80,7 +80,7 @@ The data will be extracted form the server by HTTP requests using REST API.
 5.login as a passenger.<br/> 
 6.Modify passenger as a MOOVIT user.<br/> 
 
-# Related Documentation
-User Manual
-SDS Review Summary
+### Related Documentation
+
+[SDS Review Summary](https://github.com/Shaileh/Shabus-Terminal-APP/wiki/SDS-review-summuray)
 
