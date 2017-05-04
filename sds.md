@@ -71,3 +71,11 @@ The data will be extracted form the server by HTTP requests using REST API.
 
 # 6. User Manual
 [User Manual](https://github.com/Shaileh/Shabus-Terminal-APP/wiki/user-manual)
+
+# 7. Initial Test Plan:
+1.Our application is hybrid application. So we will check this point by activating the application on android device and IOS device.<br/> 
+2.Driver password and passenger phone number should be stored in the database of firebase for testing stage.<br/> 
+3.Creating a fake account in order to simulate the operations that we have implemented.<br/> 
+4.login as a driver.<br/> 
+5.login as a passenger.<br/> 
+6.Modify passenger as a MOOVIT user.<br/> 
