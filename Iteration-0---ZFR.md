@@ -38,7 +38,22 @@ US8- The Client received a coupon with a code and type it to the application to 
 
 
 ## Task Management
-### Iteration 1 - 
+### Iteration 1 -
+
+In the first iteration we will build the first two identification pages (from US1 and US2) and navigation menu.
+
+Tasks:
+1. Build the header component
+2. Build the bus driver login component
+3. Clients identifing component
+4. Menu component
+
 ### Iteration 2 -
+
+The second iteration will dedicate to add more functionality to the application
+
+Tasks:
+1. Adding Routing to the application
+2. 
 ### Iteration 3 -
 ### Iteration 4 -   
