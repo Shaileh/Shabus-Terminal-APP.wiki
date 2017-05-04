@@ -59,4 +59,4 @@ Tasks:
 4. Build coupon component
 
 ## Documentation
-[### User manual](https://github.com/Shaileh/Shabus-Terminal-APP/wiki/user-manual)
+[User manual](https://github.com/Shaileh/Shabus-Terminal-APP/wiki/user-manual)
