@@ -58,5 +58,5 @@ Tasks:
 3. Build the moovit component
 4. Build coupon component
 
-##Documentation
-[User manual](https://github.com/Shaileh/Shabus-Terminal-APP/wiki/user-manual)
+## Documentation
+[### User manual](https://github.com/Shaileh/Shabus-Terminal-APP/wiki/user-manual)
