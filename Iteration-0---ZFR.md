@@ -60,4 +60,5 @@ Tasks:
 
 ## Documentation
 [User manual](https://github.com/Shaileh/Shabus-Terminal-APP/wiki/user-manual)
+
 [Developers manual](https://github.com/Shaileh/Shabus-Terminal-APP/wiki/developers-manual)
