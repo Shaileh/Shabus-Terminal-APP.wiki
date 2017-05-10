@@ -52,7 +52,7 @@ The data will be extracted form the server by HTTP requests using REST API.
 # 4.Non-functional Requirements:
 
 * Friendly and convenient interface, simple to use.
-* The user must by registered to the system before usage.
+* The user must be registered to the system before usage.
 * The sever must be maintained by the organization. 
 
 # 5.Risk management:
