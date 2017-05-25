@@ -16,7 +16,7 @@ In this iteration we only bulid and design the APP main pages and do not add any
 
 ### Tame Roles:
 * Shai Lehmann - master SCRUM.
-* Ran Sharon,Ibrahim Abu Rmaileh, Murrad Khalil & Yonatan Yadid -Development team.
+* Ran Sharon, Ibrahim Abu Rmaileh, Murrad Khalil & Yonatan Yadid -Development team.
 ## goals and results:
 ## Some Pictures of we implement:
 
