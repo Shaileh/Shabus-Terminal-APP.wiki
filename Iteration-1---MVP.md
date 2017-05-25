@@ -16,10 +16,10 @@ In this iteration we only bulid and design the APP main pages and do not add any
 
 ### Tame Roles:
 * Shai Lehmann - master SCRUM.
-* Ran Sharon,
+* Ran Sharon,Ibrahim Abu Rmaileh, Murrad Khalil & Yonatan Yadid -Development team.
 ## goals and results:
 ## Some Pictures of we implement:
-## Roles:
+
 
 # Issue Management
 * [link to iteration 1 issues](https://github.com/Shaileh/Shabus-Terminal-APP/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+1+%22)
