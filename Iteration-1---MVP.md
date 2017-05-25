@@ -1,12 +1,22 @@
 # Iteration 1 - MVP
 In this iteration we will build the first two identification pages (Login system and Client identifying system) and navigation menu.
 
-Tasks:
-1. Build the header component.[link of issue](https://github.com/Shaileh/Shabus-Terminal-APP/issues/14)
-2. Build the bus driver login component.[link of issue](https://github.com/Shaileh/Shabus-Terminal-APP/issues/15)
-3. Clients identifing component.[link of issue](https://github.com/Shaileh/Shabus-Terminal-APP/issues/16)
-4. Menu component.[link of issue](https://github.com/Shaileh/Shabus-Terminal-APP/issues/17)
+### Iteration Goals
+* US1- Bus Driver made Login to the terminal by personal password
+* US2- Client goes on the bus and identifying by his phone number 
 
+### Initial Design
+* APP header component.[link of issue](https://github.com/Shaileh/Shabus-Terminal-APP/issues/14)
+* APP bus driver login component.[link of issue](https://github.com/Shaileh/Shabus-Terminal-APP/issues/15)
+* APP Clients identifing component.[link of issue](https://github.com/Shaileh/Shabus-Terminal-APP/issues/16)
+* APP Menu component.[link of issue](https://github.com/Shaileh/Shabus-Terminal-APP/issues/17)
+
+### Functionality
+In this iteration we only bulid and design the APP main pages and do not add any functionality yet, this pages functionality will be added at the next iteration. 
+
+### Tame Roles:
+* Shai Lehmann - master SCRUM.
+* Ran Sharon,
 ## goals and results:
 ## Some Pictures of we implement:
 ## Roles:
