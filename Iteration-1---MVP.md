@@ -7,7 +7,7 @@ Tasks:
 3. Clients identifing component.[link of issue](https://github.com/Shaileh/Shabus-Terminal-APP/issues/16)
 4. Menu component.[link of issue](https://github.com/Shaileh/Shabus-Terminal-APP/issues/17)
 
-## Retrospective - goals and results:
+## goals and results:
 ## Some Pictures of we implement:
 ## Roles:
 
