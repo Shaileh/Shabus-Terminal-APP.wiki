@@ -15,12 +15,26 @@ In this iteration we will build the first two identification pages (Login system
 In this iteration we only bulid and design the APP main pages and do not add any functionality yet, this pages functionality will be added at the next iteration. 
 
 ### Tame Roles:
-* Shai Lehmann - master SCRUM.
-* Ran Sharon, Ibrahim Abu Rmaileh, Murrad Khalil & Yonatan Yadid -Development team.
+* Master SCRUM - Shai Lehmann.
+* Product Owner - 
+* Development team - Ran Sharon, Shai Lehmann, Ibrahim Abu Rmaileh, Murrad Khalil & Yonatan Yadid.
 ## goals and results:
+Start the first visual skeleton of the application with a bit of mock elements.
+
+results:
+1. Driver Log in Page
+2. Client identifying page
+3. Menu component
+
 ## Some Pictures of we implement:
 
 
 # Issue Management
 * [link to iteration 1 issues](https://github.com/Shaileh/Shabus-Terminal-APP/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+1+%22)
 * [progress](https://github.com/Shaileh/Shabus-Terminal-APP/projects/1)
+
+#Next itertion planing 
+1. Adding Routing to the application
+2. Build servies to comunicate with shabus server (the servies will not used by the component in this stage)
+3. Build the moovit component
+4. Build coupon component
