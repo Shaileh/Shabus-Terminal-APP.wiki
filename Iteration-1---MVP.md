@@ -33,7 +33,7 @@ results:
 * [link to iteration 1 issues](https://github.com/Shaileh/Shabus-Terminal-APP/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+1+%22)
 * [progress](https://github.com/Shaileh/Shabus-Terminal-APP/projects/1)
 
-#Next itertion planing 
+# Next itertion planing 
 1. Adding Routing to the application
 2. Build servies to comunicate with shabus server (the servies will not used by the component in this stage)
 3. Build the moovit component
