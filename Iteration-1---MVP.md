@@ -20,7 +20,7 @@ In this iteration we only bulid and design the APP main pages and do not add any
 
 ### Tame Roles:
 * Master SCRUM - Shai Lehmann.
-* Product Owner - 
+* Product Owner - Nadav, Eliahu from Shabus
 * Development team - Ran Sharon, Shai Lehmann, Ibrahim Abu Rmaileh, Murrad Khalil & Yonatan Yadid.
 ## goals and results:
 Start the first visual skeleton of the application with a bit of mock elements.
