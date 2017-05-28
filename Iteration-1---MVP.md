@@ -53,6 +53,6 @@ Hello to our programmers, we are very pleased to hear that you are continuing to
 * received in 9.5.17
 # Next itertion planing 
 1. Adding Routing to the application
-2. Build servies to comunicate with shabus server (the servies will not used by the component in this stage)
+2. Build services to comunicate with shabus server (the services will not used by the component in this stage)
 3. Build the moovit component
 4. Build coupon component
