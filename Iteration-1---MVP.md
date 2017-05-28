@@ -1,5 +1,9 @@
 # Iteration 1 - MVP
-In this iteration we will build the first two identification pages (Login system and Client identifying system) and navigation menu.
+In this iteration we will build the first skeleton of the application.
+It contain  the two main pages: 
+1. Driver identification page.(Login system)
+2. Client identification page. (Client identifying system) 
+3. Navigation menu.
 
 ### Iteration Goals
 * US1- Bus Driver made Login to the terminal by personal password
