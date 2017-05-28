@@ -33,11 +33,12 @@ results:
 * [link to iteration 1 issues](https://github.com/Shaileh/Shabus-Terminal-APP/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+1+%22)
 * [progress](https://github.com/Shaileh/Shabus-Terminal-APP/projects/1)
 
+### Screen shots
 **before:**
 ![](https://github.com/Shaileh/Shabus-Terminal-APP/blob/master/Materials/mission%20board.png)
 **after:**
 ![](https://github.com/Shaileh/Shabus-Terminal-APP/blob/master/Materials/mission%20board%202.png)
-### Screen shots
+
 
 ## CRC Cards
 in this iteration we will focus on Passenger and Driver CRC Cards. you can see the cards in this [Link](https://github.com/Shaileh/Shabus-Terminal-APP/wiki/sds#23crc-cards).
