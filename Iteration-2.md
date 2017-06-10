@@ -40,7 +40,7 @@ results:
 ![Driver login](https://github.com/Shaileh/Shabus-Terminal-APP/blob/master/Materials/Iter1/%E2%80%8Fdriver.PNG?raw=true)![Client](https://github.com/Shaileh/Shabus-Terminal-APP/blob/master/Materials/Iter1/%E2%80%8F%E2%80%8FClient.PNG?raw=true)![Menu](https://github.com/Shaileh/Shabus-Terminal-APP/blob/master/Materials/Iter1/menu.PNG?raw=true)
 
 # Issue Management///
-* [link to iteration 1 issues](https://github.com/Shaileh/Shabus-Terminal-APP/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+1+%22)
+* [link to iteration 2 issues](https://github.com/Shaileh/Shabus-Terminal-APP/milestone/3)
 * [progress](https://github.com/Shaileh/Shabus-Terminal-APP/projects/1)
 
 ### Screen shots//
@@ -50,14 +50,13 @@ results:
 ![](https://github.com/Shaileh/Shabus-Terminal-APP/blob/master/Materials/mission%20board%202.png)
 
 
-## CRC Cards//
+## CRC Cards
 in this iteration we will focus on Passenger and Driver CRC Cards. you can see the cards in this [Link](https://github.com/Shaileh/Shabus-Terminal-APP/wiki/sds#23crc-cards).
 
-## Feedback from client//
-Hello to our programmers, we are very pleased to hear that you are continuing to develop the application and we greatly appreciate your investment in this project.
+## Feedback from client
+There in no feedback from the client
 
-* received in 9.5.17///
-# Next itertion planing 
+# Next itertion planing //
 1. Adding Routing to the application
 2. Build services to comunicate with shabus server (the services will not used by the component in this stage)
 3. Build the moovit component
