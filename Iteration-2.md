@@ -17,19 +17,19 @@ In this iteration we will add more functionality to the application
 * Creating MOOVIT page.[link of issue](https://github.com/Shaileh/Shabus-Terminal-APP/issues/26)
 
 ### Functionality
-In this iteration we will finish to built ...
+In this iteration we will finish to built the main skeleton of the app by finishing the moovit page and the coupon page. In addition in this iteration we will add the navigation option between the pages by adding the routing operations.
+At the end we will build the service to communicate with shabus server.
 
 ### Tame Roles:
 * Master SCRUM - Shai Lehmann.
 * Product Owner - Nadav, Eliahu from Shabus
 * Development team - Ran Sharon, Shai Lehmann, Ibrahim Abu Rmaileh, Murrad Khalil & Yonatan Yadid.
 ## goals and results:
-Start the first visual skeleton of the application with a bit of mock elements.
 
-results:///
-1. Driver Log in Page
-2. Client identifying page
-3. Menu component
+results:
+1. Moovit page
+2. Coupon page
+3. Routing between pages
 
 ## Some Pictures of we implement:///
 ![Driver login](https://github.com/Shaileh/Shabus-Terminal-APP/blob/master/Materials/Iter1/%E2%80%8Fdriver.PNG?raw=true)![Client](https://github.com/Shaileh/Shabus-Terminal-APP/blob/master/Materials/Iter1/%E2%80%8F%E2%80%8FClient.PNG?raw=true)![Menu](https://github.com/Shaileh/Shabus-Terminal-APP/blob/master/Materials/Iter1/menu.PNG?raw=true)
