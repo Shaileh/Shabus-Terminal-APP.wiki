@@ -15,6 +15,11 @@ In this iteration we will add more functionality to the application
 
 ### Initial Design
 * Creating MOOVIT page.[link of issue](https://github.com/Shaileh/Shabus-Terminal-APP/issues/26)
+* Checking if the input (passenger) has used Moovit ride already - Passenger identification. [link of issue](https://github.com/Shaileh/Shabus-Terminal-APP/issues/28)
+* Getting the input from the passenger identification page to the moovit page. [link of issue](https://github.com/Shaileh/Shabus-Terminal-APP/issues/27)
+* Creating coupon system component.[link of issue](https://github.com/Shaileh/Shabus-Terminal-APP/issues/37)
+
+
 
 ### Functionality
 In this iteration we will finish to built the main skeleton of the app by finishing the moovit page and the coupon page. In addition in this iteration we will add the navigation option between the pages by adding the routing operations.
