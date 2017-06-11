@@ -1,10 +1,10 @@
 # Iteration 2
 In this iteration we will add more functionality to the application
 
-1. Adding Routing to the application
-2. Build servies to comunicate with shabus server (the servies will not used by the component in this stage)
-3. Build the moovit component
-4. Build coupon component
+1. Move the hole application to ionic
+2. Adding Routing to the application
+3. Build servies to comunicate with shabus server (the servies will not used by the component in this stage)
+4. Build the moovit component
 
 
 ### Iteration Goals
@@ -17,7 +17,6 @@ In this iteration we will add more functionality to the application
 * Creating MOOVIT page.[link of issue](https://github.com/Shaileh/Shabus-Terminal-APP/issues/26)
 * Checking if the input (passenger) has used Moovit ride already - Passenger identification. [link of issue](https://github.com/Shaileh/Shabus-Terminal-APP/issues/28)
 * Getting the input from the passenger identification page to the moovit page. [link of issue](https://github.com/Shaileh/Shabus-Terminal-APP/issues/27)
-* Creating coupon system component.[link of issue](https://github.com/Shaileh/Shabus-Terminal-APP/issues/37)
 
 
 
@@ -33,7 +32,7 @@ At the end we will build the service to communicate with shabus server.
 
 results:
 1. Moovit page
-2. Coupon page
+2. Adding Ionic 
 3. Routing between pages
 
 ## Some Pictures of we implement:///
@@ -56,8 +55,6 @@ in this iteration we will focus on Passenger and Driver CRC Cards. you can see t
 ## Feedback from client
 There in no feedback from the client
 
-# Next itertion planing //
-1. Adding Routing to the application
-2. Build services to comunicate with shabus server (the services will not used by the component in this stage)
-3. Build the moovit component
-4. Build coupon component
+# Next itertion planing 
+1. Build coupon component
+2. Build the communication with shabus server
