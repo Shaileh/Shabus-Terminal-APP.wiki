@@ -46,7 +46,7 @@ results:
 **before:**
 ![](https://github.com/Shaileh/Shabus-Terminal-APP/blob/master/Materials/mission%20board.png)
 **after:**
-![](https://github.com/Shaileh/Shabus-Terminal-APP/blob/master/Materials/mission%20board%202.png)
+![](https://github.com/Shaileh/Shabus-Terminal-APP/blob/master/Materials/missiob%20board%20itr2.PNG)
 
 
 ## CRC Cards
