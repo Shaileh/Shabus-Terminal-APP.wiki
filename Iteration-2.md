@@ -1,4 +1,4 @@
-# Iteration 2
+# Iteration 2 - Functional Implementations
 In this iteration we will add more functionality to the application
 
 1. Move the hole application to ionic
